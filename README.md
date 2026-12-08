@@ -2,7 +2,9 @@
 
 CSE 20312 Data Structures Final Project, Amir Tomashpayev
 
-I picked Package Dependency Resolver, because after studying Kahn's topological sort in class, it was interesting for me, how it could be used and how package managers like npm and pip work under the hood! Project: A command line tool that reads a JSON file of packages and their dependencies and prints a valid install order, grouped into stages that can run in parallel. It detects circular dependencies and reports the exact cycle. It models what tools like `pip`, `npm`, and `make` do internally.
+I picked Package Dependency Resolver, because after studying Kahn's topological sort in class, it was interesting for me, how it could be used and how package managers like npm and pip work under the hood! 
+
+Project: A command line tool that reads a JSON file of packages and their dependencies and prints a valid install order, grouped into stages that can run in parallel. It detects circular dependencies and reports the exact cycle. It models what tools like `pip`, `npm`, and `make` do internally.
 
 ## Usage
 
