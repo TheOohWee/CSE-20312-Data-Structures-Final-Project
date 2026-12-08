@@ -6,7 +6,7 @@ I picked Package Dependency Resolver, because after studying Kahn's topological 
 
 Project: A command line tool that reads a JSON file of packages and their dependencies and prints a valid install order, grouped into stages that can run in parallel. It detects circular dependencies and reports the exact cycle. It models what tools like `pip`, `npm`, and `make` do internally.
 
-I learned OOP this semester in Software Systems, so I wrote all functions under one `DependencyGraph` class, which was also pretty fun!
+I learned OOP this semester in Software Systems, so I wrote all functions under one `DependencyGraph` classs, which was also pretty fun!
 
 ## Screenshot
 When running without flags:
