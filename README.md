@@ -1,2 +1,42 @@
-# CSE-20312-Data-Structures-Final-Project
-CSE 20312 Data Structures Final Project
+# Package Dependency Resolver
+
+CSE 20312 Data Structures Final Project, Amir Tomashpayev
+
+A command line tool that reads a JSON file of packages and their dependencies and prints a valid install order, grouped into stages that can run in parallel. It detects circular dependencies and reports the exact cycle. It models what tools like `pip`, `npm`, and `make` do internally.
+
+## Usage
+
+```
+python3 resolver.py examples/webapp.json               # staged install order
+python3 resolver.py examples/webapp.json --target auth # only what auth needs
+python3 resolver.py examples/diamond.json --flat       # one package per step
+python3 resolver.py examples/cycle.json                # reports the cycle, exit code 1
+```
+
+Spec format: `{"app": ["api-server", "frontend"], "frontend": ["ui-kit"], "ui-kit": []}`
+
+## Design
+
+| Piece | Data structure / algorithm | Cost |
+|---|---|---|
+| Graph storage | Adjacency list (dict of sets), edge `B -> A` means A needs B | O(V + E) memory |
+| Install order and parallel stages | Kahn's algorithm (topological sort with in-degree counts), processed level by level | O(V + E) |
+| Cycle detection and reporting | Iterative DFS with white/gray/black coloring, parent pointers rebuild the cycle | O(V + E) |
+| `--target` | BFS over prerequisite edges to extract the needed subgraph | O(V + E) |
+
+## Files
+
+* `dependency_graph.py`: `DependencyGraph` class and `CircularDependencyError`
+* `resolver.py`: argparse CLI
+* `test_dependency_graph.py`: unit tests (`python3 -m unittest -v`)
+* `benchmark.py`: bootstrap experiment comparing against `graphlib.TopologicalSorter`
+* `examples/`: sample specs (realistic web app, diamond, cycle)
+
+## Bootstrap project
+
+Extends the HW10B topological sort work: I benchmarked my Kahn implementation against Python's standard library `graphlib.TopologicalSorter` on random DAGs up to 200,000 packages and about 1,000,000 edges. Both scale linearly; mine runs within about 1.0x to 1.5x of the standard library, including graph construction.
+
+## Use of AI
+
+<!-- TODO Amir: edit this so it accurately describes how you used AI. -->
+I used Claude (Anthropic) to help design and write the initial implementation of the `DependencyGraph` class, the CLI, the unit tests, and the benchmark script, and to draft this README and my demo video script. I reviewed and ran all of the code, and I can explain how each part works.

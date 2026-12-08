@@ -1,0 +1,6 @@
+{
+  "app":          ["auth-service"],
+  "auth-service": ["user-service"],
+  "user-service": ["database"],
+  "database":     ["auth-service"]
+}

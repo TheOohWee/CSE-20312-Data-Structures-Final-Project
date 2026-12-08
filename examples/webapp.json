@@ -1,0 +1,11 @@
+{
+  "app":         ["api-server", "frontend"],
+  "api-server":  ["db-driver", "auth", "logging"],
+  "frontend":    ["ui-kit", "logging"],
+  "auth":        ["crypto", "db-driver"],
+  "db-driver":   ["core-utils"],
+  "ui-kit":      ["core-utils"],
+  "crypto":      ["core-utils"],
+  "logging":     [],
+  "core-utils":  []
+}
