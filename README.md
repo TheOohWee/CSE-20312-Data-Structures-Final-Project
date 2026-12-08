@@ -28,11 +28,11 @@ python3 resolver.py examples/cycle.json                # 4. reports the cycle, e
 
 ## Files
 
-* `dependency_graph.py`: `DependencyGraph` class and `CircularDependencyError`
-* `resolver.py`: argparse CLI
+* `dependency_graph.py`: 	the data structure and all three algorithms
+* `resolver.py`: the command line tool 
 * `test_dependency_graph.py`: unit tests (`python3 -m unittest -v`)
-* `benchmark.py`: bootstrap experiment comparing against `graphlib.TopologicalSorter`
-* `examples/`: sample specs (realistic web app, diamond, cycle)
+* `benchmark.py`: bootstrap experiment comparing my sort against `graphlib.TopologicalSorter`
+* `examples/`: sample inputs for the demo (realistic web app, diamond, cycle)
 
 ## Bootstrap project
 
