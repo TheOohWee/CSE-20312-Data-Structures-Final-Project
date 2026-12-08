@@ -56,3 +56,5 @@ Extends the HW10B topological sort work: I benchmarked my Kahn implementation ag
 
 <!-- TODO Amir: edit this so it accurately describes how you used AI. -->
 I used Claude to help design and write the initial implementation of the `DependencyGraph` class and the benchmark script. I reviewed and ran all of the code, added unit tests, and I can explain how each part works.
+
+The only thing I didn't like AI do was command line parsing. I don't like argparse, but as long as it works, and I understand it, it is fine.
