@@ -8,14 +8,14 @@ Project: A command line tool that reads a JSON file of packages and their depend
 
 ## Usage
 
-```
-python3 resolver.py examples/webapp.json               # staged install order
-python3 resolver.py examples/webapp.json --target auth # only what auth needs
-python3 resolver.py examples/diamond.json --flat       # one package per step
-python3 resolver.py examples/cycle.json                # reports the cycle, exit code 1
-```
+Use it with the examples:
 
-Spec format: `{"app": ["api-server", "frontend"], "frontend": ["ui-kit"], "ui-kit": []}`
+```
+python3 resolver.py examples/webapp.json               # 1. install order
+python3 resolver.py examples/webapp.json --target auth # 2. only what auth needs
+python3 resolver.py examples/diamond.json --flat       # 3. one package per step
+python3 resolver.py examples/cycle.json                # 4. reports the cycle, exit code 1
+```
 
 ## Design
 
