@@ -19,9 +19,9 @@ Spec format: `{"app": ["api-server", "frontend"], "frontend": ["ui-kit"], "ui-ki
 
 | Piece | DS / Algorithm | Cost |
 |---|---|---|
-| Graph storage | Adjacency list (dict of sets), edge `B -> A` means A needs B | O(V + E) memory |
+| Graph storage | Adjacency list, edge is `B -> A` | O(V + E) memory |
 | What order do we install packages in? | Kahn's algorithm | O(V + E) |
-| Is there a cycle and where? | Iterative DFS with white/gray/black coloring | O(V + E) |
+| Is there a cycle and where? | DFS with white/gray/black coloring | O(V + E) |
 | What does this one package need? | BFS over prerequisite edges to extract the needed subgraph | O(V + E) |
 
 ## Files
