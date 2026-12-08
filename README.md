@@ -17,12 +17,12 @@ Spec format: `{"app": ["api-server", "frontend"], "frontend": ["ui-kit"], "ui-ki
 
 ## Design
 
-| Piece | Data structure / algorithm | Cost |
+| Piece | DS / Algorithm | Cost |
 |---|---|---|
 | Graph storage | Adjacency list (dict of sets), edge `B -> A` means A needs B | O(V + E) memory |
-| Install order and parallel stages | Kahn's algorithm (topological sort with in-degree counts), processed level by level | O(V + E) |
-| Cycle detection and reporting | Iterative DFS with white/gray/black coloring, parent pointers rebuild the cycle | O(V + E) |
-| `--target` | BFS over prerequisite edges to extract the needed subgraph | O(V + E) |
+| What order do we install packages in? | Kahn's algorithm | O(V + E) |
+| Is there a cycle and where? | Iterative DFS with white/gray/black coloring | O(V + E) |
+| What does this one package need? | BFS over prerequisite edges to extract the needed subgraph | O(V + E) |
 
 ## Files
 
