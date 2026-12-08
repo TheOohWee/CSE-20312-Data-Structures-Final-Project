@@ -39,4 +39,4 @@ Extends the HW10B topological sort work: I benchmarked my Kahn implementation ag
 ## Use of AI
 
 <!-- TODO Amir: edit this so it accurately describes how you used AI. -->
-I used Claude to help design and write the initial implementation of the `DependencyGraph` class, the CLI, the unit tests, and the benchmark script. I reviewed and ran all of the code, and I can explain how each part works.
+I used Claude to help design and write the initial implementation of the `DependencyGraph` class and the benchmark script. I reviewed and ran all of the code, added unit tests, and I can explain how each part works.
