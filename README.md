@@ -9,9 +9,15 @@ Project: A command line tool that reads a JSON file of packages and their depend
 I learned OOP this semester in Software Systems, so I wrote all functions under one `DependencyGraph` class, which was also pretty fun!
 
 ## Screenshot
-When running demos:
+When running without flags:
 
 <img width="1998" height="756" alt="image" src="https://github.com/user-attachments/assets/8e213db6-b0ca-41c3-a3e2-d34372fd3480" />
+
+We can also use flags such as -help --target and -spec:
+
+<img width="1486" height="298" alt="image" src="https://github.com/user-attachments/assets/4705d0d7-eece-43ae-92f3-6d209b5d151f" />
+
+<img width="1462" height="590" alt="image" src="https://github.com/user-attachments/assets/02fd48e9-8b78-49ba-a5d2-02e4f8e6fada" />
 
 
 ## Usage
